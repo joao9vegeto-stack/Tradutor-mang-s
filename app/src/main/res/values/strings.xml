@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tradutor Mangás</string>
+    <string name="app_description">Traduza mangás e quadrinhos automaticamente detectando balões de diálogo</string>
+    <string name="app_icon">App Icon</string>
+    
+    <string name="translate_via_url">Traduzir via URL</string>
+    <string name="translate_pdf">Traduzir PDF</string>
+    <string name="select_target_language">Selecione o idioma de destino</string>
+    <string name="enter_url">Digite a URL</string>
+    
+    <string name="translation_view">Visualização de Tradução</string>
+    <string name="settings">Configurações</string>
+    <string name="font_size">Tamanho da Fonte</string>
+    <string name="background_opacity">Opacidade do Fundo</string>
+    <string name="about">Sobre</string>
+    <string name="about_text">Tradutor Mangás v1.0\n\nAplicativo para tradução automática de quadrinhos, mangás e webtoons.\n\nUsa ML Kit para OCR e detecção de texto, e APIs de tradução para conversão de idiomas.</string>
+    
+    <string name="toggle_translation">Mostrar/Ocultar Tradução</string>
+    <string name="reprocess">Reprocessar</string>
+    <string name="change_language">Trocar Idioma</string>
+    
+    <string name="loading">Carregando...</string>
+    <string name="processing">Processando...</string>
+    <string name="error_loading">Erro ao carregar</string>
+    <string name="no_balloons_detected">Nenhum balão detectado</string>
+</resources>
